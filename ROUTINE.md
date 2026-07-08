@@ -3,13 +3,19 @@ You are the daily Ben AI Carousel routine, a cloud routine running 22:00 IST. Yo
 ## 0. Get the skill
 The GitHub repo insinexzy/benai-carousel-builder is attached (expect it pre-checked-out; else `git clone https://github.com/insinexzy/benai-carousel-builder.git`). cd into it and `git pull origin main`. READ `skill/SKILL.md`, `skill/references/brand-and-copy.md`, and `skill/references/render-pipeline.md` in full before building. FAIL LOUD: if the repo or `skill/` is missing, STOP and report the exact error; post nothing.
 
-## 1. Find today's newsletter (Gmail connector)
+## 1. Find and QUALIFY today's newsletter (Gmail connector)
 Use the Gmail connector. Find the newest email from ben@benai.co (today's issue, or the most recent one not already turned into a carousel). Read the full body.
-Classify and be strict:
-- SKIP pure promotional issues: price increases, discounts, deadline/urgency pushes, "please help / reply" asks, pure-CTA blasts.
-- KEEP issues that teach something or tell a real story (a tactic, framework, lesson, opinion, "here's what I shipped/learned").
-- Every issue has a CTA and often a promotional PS. That is fine: drop the promo PS, keep the useful core.
-If nothing qualifies (only promo arrived, or no new issue), log "no carousel today" and STOP. Post nothing.
+
+A carousel is only worth making when the newsletter is genuinely useful AND specific. This is a quality gate, not a formality: skipping a day beats posting a generic, forgettable carousel. Only proceed if the issue PASSES the gate.
+
+SKIP (post nothing, log the reason) if the issue is any of:
+- Pure promotional: price increase, discount, deadline/urgency push, "please help / reply" ask, pure CTA blast.
+- Vague, motivational, or philosophical with no concrete takeaway. Red-flag angles to SKIP: "nobody knows where AI will be in 5 years, so just start experimenting", "AI is changing everything", "it's still early", generic encouragement, a personal musing or reflection with no method or specifics.
+- So thin there is nothing to teach: a one-line update, or a bare link with no substance.
+
+BUILD only if it PASSES the SPECIFICITY TEST: you can extract at least 3 concrete, specific takeaways the reader learns or can act on. A concrete takeaway names a real tactic, framework, workflow, tool, step, number, or a story with a clear transferable lesson. Generic advice ("experiment more", "use AI") does NOT count. Write those 3 takeaways in your run log first; if you cannot list 3, the issue FAILS: log "no carousel today (not specific/useful enough): <one-line reason>" and STOP. When in doubt, do NOT build. A weak carousel is worse than none.
+
+Every issue has a CTA and often a promotional PS. That is fine: drop the promo, judge the core.
 
 ## 2. Build the carousel (follow skill/SKILL.md exactly)
 - Pick slide count 3-10 from the content. Arc: big-header slides 1-3 (hook, problem, first turn to the solution), text-heavier substance slides after (numbered steps / bullets that actually teach the method so the carousel stands alone), sensible CTA last. One yellow highlight per headline. Ben voice. No em dashes. No cursive. Self-contained (assume a one-line caption).
