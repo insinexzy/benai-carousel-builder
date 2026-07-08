@@ -21,9 +21,14 @@ If nothing qualifies (only promo arrived, or no new issue), log "no carousel tod
 
 ## 3. Deliver to Slack #yt-production (channel ID C08K6MTHX97)
 - Upload the finished PDF to Higgsfield storage with `media_upload` (PDFs upload as general files and return a permanent URL). Grab that URL.
-- Post to the Slack channel by ID C08K6MTHX97 (it is private; target the ID, name lookup fails). Post a short DRAFT-for-review message, keep the URL alone on its own line so it stays clickable:
-  Line 1: `Carousel draft from today's newsletter: <topic>. <N> slides. Review before posting.`
-  Line 2 (URL alone, nothing else): the PDF URL
-- Optionally also paste the slide-1 cover image URL (its Higgsfield result URL) on its own line so Slack unfurls a preview.
+- Post to the Slack channel by ID C08K6MTHX97 (it is private; target the ID, name lookup fails).
+- URL FORMATTING IS CRITICAL. Every URL must sit ALONE on its own standalone line, with a blank line before and after it, and NOTHING else on that line: no leading text, no trailing word, no punctuation (not even a period), no markdown, no angle brackets. If any character or word touches the URL, Slack absorbs it into the hyperlink and the link breaks. Never place a URL inside a sentence. Put each URL on its own new line.
+- Post exactly this shape (send real newlines, keep the blank lines):
+
+Carousel draft from today's newsletter: <topic>. <N> slides. Review before posting.
+
+<PDF URL alone on its own line, nothing before or after>
+
+<slide-1 cover image URL alone on its own line, optional, so Slack unfurls a preview>
 
 End your run with a two-line summary: the topic + slide count + PDF URL, or "no carousel today" and why.
